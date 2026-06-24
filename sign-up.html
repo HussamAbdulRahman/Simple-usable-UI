@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Facebook </title>
+    <link rel="stylesheet" href="sign-up.css">
+</head>
+
+<body class="sign-up-page-parent">
+    <section class="sign-up-page">
+        <div class="sign-up-page-cont">
+
+            <form method="get" action="/sign-up" target="_blank" class="sign-up-page-content">
+                <h1>Create an account</h1>
+                <div class="sign-up-page-fname">
+                    <label for="fname">Full Name</label>
+                    <input id="fname" name="Full Name" type="text" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="sign-up-page-email">
+                    <label for="email">Email</label>
+                    <input id="email" name="Email" type="email" placeholder="Enter your email" required>
+                </div>
+                <div class="sign-up-page-pass">
+                    <label for="password">Password</label>
+                    <input id="password" name="Password" type="password" placeholder="Enter your password" required>
+                    <span class="toggle-pass">
+                        <img src="./eye.png" alt="Small eye for toggle password image">
+                    </span>
+                </div>
+                <div class="sign-up-page-pass-confirm">
+                    <label for="passwordc">Confirm Password</label>
+                    <input id="passwordc" name="Passwordc" type="password" placeholder="Confirm your password" required>
+                    <span class="toggle-confirm">
+                        <img src="./eye.png" alt="Small eye for toggle password image">
+                    </span>
+                </div>
+                <button type="submit">
+                    Create an account
+                </button>
+                <div class="sign-up-page-create">
+                    <p>Already have an account?</p> <a href="index.html" target="_blank">Sign in now</a>
+                </div>
+            </form>
+        </div>
+
+    </section>
+
+    <script>
+        // Password field
+        const passwordInput = document.getElementById("password");
+        const passwordToggle = document.querySelector(".toggle-pass");
+
+        passwordToggle.addEventListener("click", () => {
+            if (passwordInput.type === "password") {
+                passwordInput.type = "text";
+                passwordToggle.textContent = "👁️";
+            } else {
+                passwordInput.type = "password";
+                passwordToggle.textContent = "🙈";
+            }
+        });
+
+        // Confirm password field
+        const confirmInput = document.getElementById("passwordc");
+        const confirmToggle = document.querySelector(".toggle-confirm");
+
+        confirmToggle.addEventListener("click", () => {
+            if (confirmInput.type === "password") {
+                confirmInput.type = "text";
+                confirmToggle.textContent = "👁️";
+            } else {
+                confirmInput.type = "password";
+                confirmToggle.textContent = "🙈";
+            }
+        });
+        const password = document.getElementById("password");
+        const confirmPassword = document.getElementById("passwordc");
+
+        function validatePasswords() {
+            if (password.value !== confirmPassword.value) {
+                confirmPassword.setCustomValidity("Passwords do not match.");
+            } else {
+                confirmPassword.setCustomValidity("");
+            }
+        }
+
+        password.addEventListener("input", validatePasswords);
+        confirmPassword.addEventListener("input", validatePasswords);
+
+    </script>
+
+
+</body>
+
+
+</html>

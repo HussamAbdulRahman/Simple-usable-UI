@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.login-page-parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #8b8b8b33;
+}
+
+.login-page {
+    width: 95vw;
+    min-height: 95vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(255, 255, 255);
+}
+
+.login-page-cont {
+    width: 100%;
+    max-width: 450px;
+    background-color: #fff;
+    padding: 75px 32px;
+    border-radius: 30px;
+    box-shadow: 0 8px 24px rgba(43, 43, 43, 0.226);
+
+}
+
+.login-page-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    justify-content: center;
+}
+
+.login-page-content h1 {
+    text-align: center;
+}
+
+.login-page-email,
+.login-page-pass {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+
+.login-page-email label,
+.login-page-pass label {
+    color: #666;
+    font-size: 14px;
+}
+
+.login-page-content input {
+    width: 100%;
+    height: 44px;
+    padding: 0 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.login-page-content button {
+    width: 100%;
+    height: 44px;
+    border: none;
+    border-radius: 32px;
+    background-color: #3457d6;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login-page-sign {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.login-page-sign p {
+    color: #898b8c;
+}
+
+.login-page-sign a {
+    text-decoration: none;
+    color: #3457d4;
+    transition: all 0.50s ease-in-out;
+}
+
+#email,
+#password {
+    background-color: #fafafa;
+}
+
+.login-page-email label {
+    color: #898b8c;
+}
+
+.login-page-pass label {
+    color: #898b8c;
+}
+
+.login-page-pass {
+    position: relative;
+}
+
+.toggle-pass {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    /* aligns with the input */
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+.toggle-pass img {
+    width: 20px;
+    height: 20px;
+    display: block;
+}
